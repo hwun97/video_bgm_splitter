@@ -1,0 +1,18 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# macOS system file
+.DS_Store
+
+# Virtual environment
+demucs-env/
+
+# Temporary outputs
+audio.wav
+separated/
+output/
+source/
+
+# Log files
+*.log
